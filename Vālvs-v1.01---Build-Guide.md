@@ -35,3 +35,15 @@ Building Vālvs is fairly easy and should be pretty self explanatory for experie
 **Step 7** - If you like, you can clean up any flux residue with some IPA for a nice clean finish.
 
 ---
+
+### Calibration/Adjustment
+There are no hard and fast rules here. The module is intended to be pretty flexible in terms of gain/distortion so it's very much a case of setting it up to your own taste. You could calibrate each of the 4 VCAs as closely as possible to each other to keep things consistent or you could set each up to have a different character/flavour. 
+
+Each VCA has 4 trimmers on the back of the PCB:
+
+- Plate; this adjusts the plate resistance between 8.2k and 28.2k, which affects the overall gain of the VCA
+- CV Init; this adjusts the initial gain voltage, which can be trimmed to ensure the VCA closes completely
+- Clean; adjusts the amount of distortion for the "Clean" mode
+- Dist; adjusts the amount of distortion for the "Dirty" mode
+
+It's _fairly_ important to get the CV Init trimmed correctly to avoid any audible bleed, but other than that, it's down to taste. You shoud be aware that with additional gain/distortion, there will be inevitable additional noise, so experiment to find the sweet spots.
