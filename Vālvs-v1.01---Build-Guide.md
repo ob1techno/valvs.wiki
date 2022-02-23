@@ -12,7 +12,7 @@ Building Vālvs is fairly easy and should be pretty self explanatory for experie
 ---
 
 ![Build Step 3](https://github.com/ob1techno/valvs/blob/main/Images/ValvsBuild03.png)
-**Step 3** - Flip the board over and solder the LEDs so they sit flush with the PCB. Solder the film caps, making sure they will fit under the panel (you can push-fit a pot to check this). If not, they'll have to go on the back. Finally, solder the tubes, being careful to get the right leads in the right holes and making sure none of them touch - I use some heat shrink tube here to be sure it's all isolated.
+**Step 3** - Flip the board over and solder the LEDs so they sit flush with the PCB. Solder the film caps, making sure they will fit under the panel (you can push-fit a pot to check this). If not, they'll have to go on the back. Finally, solder the tubes, being careful to get the right leads in the right holes and making sure none of them touch - I use some heat shrink tube here to be sure it's all isolated. If you do use heat shrink tube, be careful not to overheat the tubes while you shrink it; if you crack a tube, it won’t work!
 
 ---
 
