@@ -1,5 +1,7 @@
 Building Vālvs is fairly easy and should be pretty self explanatory for experienced builders.
 
+**N.B. This guide is using the v1.01 PCB, but the same principles apply to all versions.**
+
 ## Build Photos
 ![Build Step 1](https://github.com/ob1techno/valvs/blob/main/Images/ValvsBuild01.png)
 **Step 1** - First, solder all of the surface mount parts on the rear of the board. I tend to start with ICs/seminconductors, then solder the passive components afterwards, but any order is fine!
